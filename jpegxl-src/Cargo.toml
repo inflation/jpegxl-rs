@@ -5,7 +5,7 @@ license = "BSD-3-Clause"
 name = "jpegxl-src"
 readme = "README.md"
 repository.workspace = true
-version = "0.13.0"
+version = "0.13.1"
 rust-version.workspace = true
 exclude = [
     "libjxl/third_party/libpng",
