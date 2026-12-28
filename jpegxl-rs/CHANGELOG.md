@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [0.17.1+libjxl-0.13.0](https://github.com/inflation/jpegxl-rs/compare/jpegxl-rs-v0.17.0+libjxl-0.13.0...jpegxl-rs-v0.17.1+libjxl-0.13.0)
+
+### ⚙️ Miscellaneous Tasks
+
+- Updated the following local packages: jpegxl-sys - ([0000000](https://github.com/inflation/jpegxl-rs/commit/0000000))
+
+
 ## [0.16.0+libjxl-0.12.0](https://github.com/inflation/jpegxl-rs/compare/jpegxl-rs-v0.15.0+libjxl-0.12.0...jpegxl-rs-v0.16.0+libjxl-0.12.0)
 
 ### ⚠️ Migration

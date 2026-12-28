@@ -428,7 +428,7 @@ dependencies = [
 
 [[package]]
 name = "jpegxl-rs"
-version = "0.17.0+libjxl-0.13.0"
+version = "0.17.1+libjxl-0.13.0"
 dependencies = [
  "bon",
  "byteorder",
@@ -444,14 +444,14 @@ dependencies = [
 
 [[package]]
 name = "jpegxl-src"
-version = "0.13.0"
+version = "0.13.1"
 dependencies = [
  "cmake",
 ]
 
 [[package]]
 name = "jpegxl-sys"
-version = "0.14.0+libjxl-0.13.0"
+version = "0.14.1+libjxl-0.13.0"
 dependencies = [
  "image",
  "jpegxl-src",

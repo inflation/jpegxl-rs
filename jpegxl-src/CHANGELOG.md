@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [0.13.1](https://github.com/inflation/jpegxl-rs/compare/jpegxl-src-v0.13.0...jpegxl-src-v0.13.1)
+
+### 🐛 Bug Fixes
+
+- *(jpegxl-src)* Correct license header - ([b564fe2](https://github.com/inflation/jpegxl-rs/commit/b564fe28f6bc99b062a089a82d4042978b9866b0))
+
+
 ## [0.12.0]
 
 ### ⚙️ Miscellaneous Tasks
